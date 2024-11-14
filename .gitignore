@@ -1,7 +1,6 @@
 **/node_modules/
 **/dist/
 
-.env
 client/.env.local
 client/.env.development
 client/.env.production
@@ -12,8 +11,8 @@ client/.next/
 .DS_Store
 Thumbs.db
 
-.vscode/
 
 server/shared-local-instance.db
 server/dynamodb-local-metadata.json
 shared-local-instance.db
+config.bat
